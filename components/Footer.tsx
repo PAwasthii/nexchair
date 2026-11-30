@@ -182,8 +182,12 @@ export default function Footer() {
         <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs font-medium text-[#F5EBDD]/30 sm:flex-row sm:items-center sm:justify-between">
           <span>© 2026 NexChair</span>
           <div className="flex gap-4">
-            <span className="cursor-default">Privacy</span>
-            <span className="cursor-default">Terms &amp; Conditions</span>
+            <Link href="/privacy-policy" className="transition hover:text-[#F5EBDD]/60">
+              Privacy
+            </Link>
+            <Link href="/terms-and-conditions" className="transition hover:text-[#F5EBDD]/60">
+              Terms &amp; Conditions
+            </Link>
           </div>
         </div>
       </div>
