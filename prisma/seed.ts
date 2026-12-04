@@ -72,11 +72,11 @@ async function main() {
 
   const categoryDefs = [
     { name: "Executive Chair", sortOrder: 1 },
-    { name: "Ergonomic Chair", sortOrder: 2 },
-    { name: "Visitor Chair",   sortOrder: 3 },
-    { name: "Lounge Chair",    sortOrder: 4 },
-    { name: "Canteen Chair",   sortOrder: 5 },
-    { name: "Staff Chair",     sortOrder: 6 },
+    { name: "Staff Chair",     sortOrder: 2 },
+    { name: "Ergonomic Chair", sortOrder: 3 },
+    { name: "Visitor Chair",   sortOrder: 4 },
+    { name: "Lounge Chair",    sortOrder: 5 },
+    { name: "Canteen Chair",   sortOrder: 6 },
   ];
 
   const categoryMap = new Map<string, string>();
