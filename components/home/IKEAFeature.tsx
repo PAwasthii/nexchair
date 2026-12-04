@@ -2,8 +2,6 @@ import Image from "next/image";
 
 const PRODUCT_IMAGE_URL = "/images/IKEA-artifact.jpeg";
 
-const IKEA_PRODUCT_URL =
-  "https://www.ikea.com/in/en/p/glostad-2-seat-sofa-knisa-dark-grey-10489009/";
 
 export default function IKEAFeature() {
   return (
@@ -54,28 +52,6 @@ export default function IKEAFeature() {
               </div>
             </div>
 
-            <div className="mt-8">
-              <a
-                href={IKEA_PRODUCT_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 rounded-full border border-[#E8AD4D]/50 px-6 py-3 text-sm font-semibold text-[#FFF9F0] transition duration-200 hover:border-[#E8AD4D] hover:bg-[#E8AD4D]/10"
-              >
-                View on IKEA
-                <svg
-                  className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
-                  viewBox="0 0 14 14"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.75"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M1 7h12M7.5 2.5 13 7 7.5 11.5" />
-                </svg>
-              </a>
-            </div>
           </div>
 
           {/* Image panel */}
