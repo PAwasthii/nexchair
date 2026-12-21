@@ -3,7 +3,7 @@ import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { requireAdminSession } from "@/lib/auth/admin";
 
-export const metadata = { title: "Dashboard · NexChair Admin" };
+export const metadata = { title: "Dashboard · NexChaire Admin" };
 
 type StatCardProps = {
   label: string;

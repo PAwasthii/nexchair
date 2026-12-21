@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | NexChair",
+  title: "Terms & Conditions | NexChaire",
   description:
-    "Read NexChair's Terms & Conditions governing the use of nexchair.in and every quote, order and purchase of NexChair products.",
+    "Read NexChaire's Terms & Conditions governing the use of nexchair.in and every quote, order and purchase of NexChaire products.",
 };
 
 export default function TermsAndConditionsPage() {
@@ -54,10 +54,10 @@ export default function TermsAndConditionsPage() {
           </h2>
           <p className="mb-4 text-[15px] leading-7">
             These Terms &amp; Conditions govern your use of www.nexchair.in and every
-            quote, order and purchase of NexChair products. NexChair is a seating brand
+            quote, order and purchase of NexChaire products. NexChaire is a seating brand
             of Office Mantra, operated by Rujula Furnitures, Chakan Talegaon Road,
             Chakan, Pune, Maharashtra 410501 (GSTIN: 27AEBPJ0508B1ZA)
-            (&ldquo;NexChair&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;).
+            (&ldquo;NexChaire&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;).
           </p>
           <p className="mb-4 text-[15px] leading-7">
             By using the website, requesting a quote or placing an order, you accept
@@ -185,7 +185,7 @@ export default function TermsAndConditionsPage() {
             5. Warranty
           </h2>
           <p className="mb-4 text-[15px] leading-7">
-            Every NexChair chair carries a 1-year warranty from the invoice date against
+            Every NexChaire chair carries a 1-year warranty from the invoice date against
             manufacturing defects in material and workmanship, under normal office or
             home use.
           </p>
@@ -240,8 +240,8 @@ export default function TermsAndConditionsPage() {
             6. Intellectual property
           </h2>
           <p className="mb-4 text-[15px] leading-7">
-            The NexChair name and logo, product designs, photos, text and website content
-            belong to NexChair / Office Mantra or its licensors. You may not copy,
+            The NexChaire name and logo, product designs, photos, text and website content
+            belong to NexChaire / Office Mantra or its licensors. You may not copy,
             reproduce, sell or use them commercially without our written permission.
             Third-party brand names shown on the website belong to their owners.
           </p>
@@ -319,7 +319,7 @@ export default function TermsAndConditionsPage() {
                   Address:
                 </dt>
                 <dd>
-                  NexChair (a brand of Office Mantra), Chakan Talegaon Road, Chakan,
+                  NexChaire (a brand of Office Mantra), Chakan Talegaon Road, Chakan,
                   Pune, Maharashtra 410501
                 </dd>
               </div>

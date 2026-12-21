@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | NexChair",
+  title: "Privacy Policy | NexChaire",
   description:
-    "Read NexChair's Privacy Policy — how we collect, use and protect your personal data under India's Digital Personal Data Protection Act, 2023.",
+    "Read NexChaire's Privacy Policy — how we collect, use and protect your personal data under India's Digital Personal Data Protection Act, 2023.",
 };
 
 const tableData = [
@@ -81,13 +81,13 @@ export default function PrivacyPolicyPage() {
             1. Who we are and what this policy covers
           </h2>
           <p className="mb-4 text-[15px] leading-7">
-            This Privacy Policy explains how NexChair collects, uses, shares and
+            This Privacy Policy explains how NexChaire collects, uses, shares and
             protects your personal data when you visit www.nexchair.in, request a
             quote, chat with us on WhatsApp, call or email us, or buy our chairs.
           </p>
           <p className="mb-4 text-[15px] leading-7">
-            NexChair is a seating brand of Office Mantra, a modular office furniture
-            manufacturer based in Pune. In this policy, &ldquo;NexChair&rdquo;,
+            NexChaire is a seating brand of Office Mantra, a modular office furniture
+            manufacturer based in Pune. In this policy, &ldquo;NexChaire&rdquo;,
             &ldquo;we&rdquo;, &ldquo;us&rdquo; and &ldquo;our&rdquo; mean Rujula
             Furnitures, having its place of business at Chakan Talegaon Road, Chakan,
             Pune, Maharashtra 410501 (GSTIN: 27AEBPJ0508B1ZA). &ldquo;You&rdquo; means
@@ -214,7 +214,7 @@ export default function PrivacyPolicyPage() {
           <ul className="mb-4 list-disc space-y-2 pl-6 text-[15px] leading-7">
             <li>
               Office Mantra and its teams for sales, manufacturing, delivery and service,
-              since NexChair is an Office Mantra brand;
+              since NexChaire is an Office Mantra brand;
             </li>
             <li>
               logistics, delivery and installation partners, who receive your name, phone
@@ -330,7 +330,7 @@ export default function PrivacyPolicyPage() {
                   Address:
                 </dt>
                 <dd>
-                  NexChair (a brand of Office Mantra), Chakan Talegaon Road, Chakan,
+                  NexChaire (a brand of Office Mantra), Chakan Talegaon Road, Chakan,
                   Pune, Maharashtra 410501
                 </dd>
               </div>

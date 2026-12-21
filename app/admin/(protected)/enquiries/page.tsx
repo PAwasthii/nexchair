@@ -4,7 +4,7 @@ import { getEnquiries } from "@/app/actions/admin-enquiries";
 import { requireAdminSession } from "@/lib/auth/admin";
 import EnquiryList from "@/components/admin/EnquiryList";
 
-export const metadata = { title: "Enquiries · NexChair Admin" };
+export const metadata = { title: "Enquiries · NexChaire Admin" };
 
 export default async function AdminEnquiriesPage({
   searchParams,

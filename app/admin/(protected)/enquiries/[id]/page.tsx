@@ -6,7 +6,7 @@ import { requireAdminSession } from "@/lib/auth/admin";
 import EnquiryNotesForm from "@/components/admin/EnquiryNotesForm";
 import EnquiryStatusForm from "@/components/admin/EnquiryStatusForm";
 
-export const metadata = { title: "Enquiry · NexChair Admin" };
+export const metadata = { title: "Enquiry · NexChaire Admin" };
 
 const STATUS_STYLES: Record<string, string> = {
   NEW: "bg-[#f5dfd4] text-[#c44e18]",

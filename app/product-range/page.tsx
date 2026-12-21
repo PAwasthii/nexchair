@@ -6,8 +6,8 @@ import { Suspense } from "react";
 import { prisma } from "@/lib/prisma";
 
 export const metadata: Metadata = {
-  title: "Product Range | NexChair",
-  description: "Browse NexChair's full range of ergonomic, executive and staff chairs. Filter by category, back type and armrests.",
+  title: "Product Range | NexChaire",
+  description: "Browse NexChaire's full range of ergonomic, executive and staff chairs. Filter by category, back type and armrests.",
 };
 
 import ProductFilters from "@/components/product-range/ProductFilters";

@@ -9,9 +9,9 @@ import { whatsappHref } from "@/lib/site";
 import SpecGallery from "@/components/specifications/SpecGallery";
 
 export const metadata: Metadata = {
-  title: "Specifications | NexChair",
+  title: "Specifications | NexChaire",
   description:
-    "Detailed specifications for NexChair's ergonomic and executive office chairs — dimensions, weight capacity, materials and warranty.",
+    "Detailed specifications for NexChaire's ergonomic and executive office chairs — dimensions, weight capacity, materials and warranty.",
 };
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────

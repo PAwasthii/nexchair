@@ -3,8 +3,8 @@ import Image from "next/image";
 import { whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About NexChair | Ergonomic Office Seating",
-  description: "Learn about NexChair – quality ergonomic office seating with full specifications, delivery and assembly across India.",
+  title: "About NexChaire | Ergonomic Office Seating",
+  description: "Learn about NexChaire – quality ergonomic office seating with full specifications, delivery and assembly across India.",
 };
 
 /* ─────────────────────────── data ──────────────────────────── */
@@ -149,7 +149,7 @@ export default function About() {
             {/* Left — text */}
             <div className="flex flex-col justify-center px-5 pb-7 pt-10 sm:px-9 lg:w-[43%] lg:px-[5%] lg:pb-8 lg:pt-[52px]">
 
-              <SectionLabel>About NexChair</SectionLabel>
+              <SectionLabel>About NexChaire</SectionLabel>
 
               <h1 className="font-display mt-5 text-[42px] font-semibold leading-[1.07] tracking-tight text-[#102F32] sm:text-[52px] lg:text-[72px]">
                 Chairs you can choose{" "}
@@ -160,7 +160,7 @@ export default function About() {
               <div className="mt-4 h-[2px] w-14 rounded-full bg-[#E8AD4D] lg:mt-5" />
 
               <p className="mt-4 text-[15px] leading-[1.75] text-[#20292B] lg:mt-5 lg:text-[17px]">
-                NexChair started from a simple frustration: buying a chair meant
+                NexChaire started from a simple frustration: buying a chair meant
                 reading words like &ldquo;premium,&rdquo; &ldquo;ergonomic&rdquo; and
                 &ldquo;ultra-comfortable&rdquo; with almost nothing behind them. We work
                 the other way around. Every chair we sell comes with its full
@@ -175,7 +175,7 @@ export default function About() {
               <div className="relative h-full overflow-hidden rounded-[60px] border-2 border-[#E8AD4D]/60 lg:rounded-[88px]">
                 <Image
                   src="/images/factory-image.png"
-                  alt="NexChair factory outlet"
+                  alt="NexChaire factory outlet"
                   fill
                   className="object-cover object-center"
                   priority
@@ -293,7 +293,7 @@ export default function About() {
 
           <h2 className="font-display mt-5 text-[34px] font-semibold leading-[1.1] tracking-tight text-[#102F32] lg:mt-7 lg:whitespace-nowrap lg:text-[50px]">
             Four principles behind every{" "}
-            <em className="italic text-[#D85B13]">NexChair sale.</em>
+            <em className="italic text-[#D85B13]">NexChaire sale.</em>
           </h2>
 
           {/* 2 × 2 card grid — each card: image left + text right */}
@@ -361,7 +361,7 @@ export default function About() {
             />
             <p className="font-display text-[26px] font-semibold leading-[1.35] text-white lg:text-[38px]">
               Whether you&rsquo;re furnishing a 200-seat office or a single home desk,
-              NexChair gives you a chair you understand before you buy it, and one
+              NexChaire gives you a chair you understand before you buy it, and one
               that holds up long after.
             </p>
           </div>

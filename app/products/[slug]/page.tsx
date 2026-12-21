@@ -15,9 +15,9 @@ export async function generateMetadata({
     where: { slug, isActive: true },
     select: { name: true, description: true },
   });
-  if (!product) return { title: "Product not found | NexChair" };
+  if (!product) return { title: "Product not found | NexChaire" };
   return {
-    title: `${product.name} | NexChair`,
+    title: `${product.name} | NexChaire`,
     description: product.description ?? undefined,
   };
 }
@@ -450,7 +450,7 @@ export default async function ProductPage({
                 </p>
 
                 <p className="mt-3 text-sm leading-6 text-[#F5EBDD]/50">
-                  Contact the NexChair team for warranty, product or service
+                  Contact the NexChaire team for warranty, product or service
                   questions.
                 </p>
 

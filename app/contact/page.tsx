@@ -3,8 +3,8 @@ import Link from "next/link";
 import ContactQuoteForm from "@/components/contact/ContactQuoteForm";
 
 export const metadata: Metadata = {
-  title: "Contact Us | NexChair",
-  description: "Request a quote for office chairs. Get a GST invoice, spec sheets and bulk pricing from the NexChair team.",
+  title: "Contact Us | NexChaire",
+  description: "Request a quote for office chairs. Get a GST invoice, spec sheets and bulk pricing from the NexChaire team.",
 };
 import {
   whatsappHref,
