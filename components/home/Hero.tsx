@@ -74,7 +74,7 @@ export default function Hero() {
 
               {/* H1 */}
               <h1 className="font-display mt-5 text-[42px] font-semibold leading-[1.07] tracking-tight text-[#FFF9F0] sm:text-[52px] lg:text-[70px]">
-                Built for the<br />long day.<br />
+                Built for the <br />long day. <br />
                 <em className="italic text-[#E8AD4D]">Sold on facts.</em>
               </h1>
 

@@ -149,7 +149,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           {product.price}
           {product.warranty && product.warranty !== "-" && (
             <span className="ml-2 font-normal text-white/40">
-              · {product.warranty} warranty
+              · {product.warranty.toLowerCase().endsWith("warranty") ? product.warranty : `${product.warranty} warranty`}
             </span>
           )}
         </p>

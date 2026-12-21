@@ -13,7 +13,7 @@ const modelOptions = [
   "Canteen Chair",
 ];
 
-const seatOptions = ["1–5", "6–20", "21–50", "Custom"];
+const seatOptions = ["1–5", "6–20", "21–50", "50+", "Custom"];
 
 const inputCls =
   "w-full rounded-[12px] border border-[#DCCAB7] bg-[#FBF2E8] px-4 py-[11px] text-[15px] text-[#292622] placeholder:text-[#A89E96] outline-none transition-all duration-200 focus:border-[#D85B13] focus:ring-2 focus:ring-[#D85B13]/15 min-h-[48px]";

@@ -3,20 +3,11 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 
-const budgetRanges: Record<string, [number, number]> = {
-  "Under ₹3,000":     [0,     3000],
-  "₹3,000–₹5,000":   [3000,  5000],
-  "₹5,000–₹8,000":   [5000,  8000],
-  "₹8,000–₹12,000":  [8000,  12000],
-  "Above ₹12,000":   [12000, Infinity],
-};
-
 const backOptions = ["Mesh", "Fabric", "Leatherette", "Leather"];
 
 const armrestOptions = [
   "Fixed",
   "Adjustable",
-  "2D Adjustable",
   "4D Adjustable",
   "No armrests",
 ];
@@ -36,17 +27,11 @@ const pillSelect =
 
 export default function SpecificationFilter() {
   const router = useRouter();
-  const [budget, setBudget] = useState("");
   const [back, setBack]     = useState("");
   const [armrests, setArmrests] = useState("");
 
   function handleShowChairs() {
     const params = new URLSearchParams();
-    if (budget) {
-      const [lo, hi] = budgetRanges[budget] ?? [0, Infinity];
-      if (lo > 0)        params.set("minPrice", String(lo));
-      if (hi < Infinity) params.set("maxPrice", String(hi));
-    }
     if (back)     params.set("back", back);
     if (armrests) params.set("armrests", armrests);
     const search = params.toString();
@@ -87,7 +72,7 @@ export default function SpecificationFilter() {
             </p>
 
             <h2 className="font-display mt-[14px] text-[30px] font-semibold leading-[1.1] tracking-tight text-white sm:text-[36px] lg:text-[44px]">
-              Find the right chair by the numbers&nbsp;that&nbsp;matter.
+              Find the right chair by&nbsp;the&nbsp;numbers&nbsp;that&nbsp;matter.
             </h2>
 
             {/* Decorative bottom rule */}
@@ -99,23 +84,6 @@ export default function SpecificationFilter() {
 
             {/* Filter row */}
             <div className="flex flex-col gap-3 sm:flex-row">
-
-              <div
-                className="relative flex-1"
-                style={{ filter: "drop-shadow(0 2px 10px rgba(0,0,0,0.30))" }}
-              >
-                <select
-                  value={budget}
-                  onChange={(e) => setBudget(e.target.value)}
-                  className={pillSelect}
-                >
-                  <option value="" className="bg-[#1C5450] text-white">Any price range</option>
-                  {Object.keys(budgetRanges).map((label) => (
-                    <option key={label} className="bg-[#1C5450] text-white">{label}</option>
-                  ))}
-                </select>
-                <Chevron />
-              </div>
 
               <div
                 className="relative flex-1"
