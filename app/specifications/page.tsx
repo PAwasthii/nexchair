@@ -692,7 +692,7 @@ export default async function SpecificationsPage({
                           )}
                           {product.warranty && product.warranty !== "-" && (
                             <span className="rounded-full border border-[#E7D4C0] px-2.5 py-1 text-[11px] font-medium text-[#77716B]">
-                              {product.warranty} warranty
+                              {product.warranty.toLowerCase().endsWith("warranty") ? product.warranty : `${product.warranty} warranty`}
                             </span>
                           )}
                           {product.maxUserWeight && product.maxUserWeight !== "-" && (
