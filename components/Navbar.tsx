@@ -52,9 +52,9 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" onClick={closeMenu}>
           <Image
-            src="/images/site/nexchair-logo.png"
-            alt="NexChair"
-            width={140}
+            src="/images/site/nexchaire-logo.png"
+            alt="NexChaire"
+            width={172}
             height={36}
             style={{ height: "36px", width: "auto" }}
             priority

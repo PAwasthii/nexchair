@@ -8,7 +8,7 @@ import {
 } from "@/lib/site";
 import ChangePasswordForm from "@/components/admin/ChangePasswordForm";
 
-export const metadata = { title: "Settings · NexChair Admin" };
+export const metadata = { title: "Settings · NexChaire Admin" };
 
 function InfoRow({ label, value }: { label: string; value: string }) {
   return (

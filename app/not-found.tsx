@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export const metadata = { title: "Page not found · NexChair" };
+export const metadata = { title: "Page not found · NexChaire" };
 
 export default function NotFound() {
   return (

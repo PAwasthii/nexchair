@@ -38,9 +38,9 @@ export default function Footer() {
             <Link href="/">
               <span className="inline-block rounded-xl bg-[#F5EBDD] px-3 py-2">
                 <Image
-                  src="/images/site/nexchair-logo.png"
-                  alt="NexChair"
-                  width={120}
+                  src="/images/site/nexchaire-logo.png"
+                  alt="NexChaire"
+                  width={143}
                   height={30}
                   style={{ height: "30px", width: "auto" }}
                 />
@@ -182,7 +182,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs font-bold text-[#F5EBDD]/30 sm:flex-row sm:items-center sm:justify-between">
-          <span>© 2026 NexChair</span>
+          <span>© 2026 NexChaire</span>
           <div className="flex gap-4">
             <Link href="/privacy-policy" className="transition hover:text-[#F5EBDD]/60">
               Privacy

@@ -2,7 +2,7 @@ import { getCatalogues } from "@/app/actions/admin-catalogues";
 import { requireAdminSession } from "@/lib/auth/admin";
 import CatalogueManager from "@/components/admin/CatalogueManager";
 
-export const metadata = { title: "Catalogues · NexChair Admin" };
+export const metadata = { title: "Catalogues · NexChaire Admin" };
 
 export default async function AdminCataloguesPage() {
   await requireAdminSession();

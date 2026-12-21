@@ -14,8 +14,8 @@ export async function generateMetadata({
     where: { slug, isActive: true },
     select: { name: true },
   });
-  if (!product) return { title: "Order Enquiry | NexChair" };
-  return { title: `Order ${product.name} | NexChair` };
+  if (!product) return { title: "Order Enquiry | NexChaire" };
+  return { title: `Order ${product.name} | NexChaire` };
 }
 
 export default async function OrderEnquiryPage({

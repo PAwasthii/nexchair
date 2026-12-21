@@ -3,7 +3,7 @@ import { getProducts } from "@/app/actions/admin-products";
 import { requireAdminSession } from "@/lib/auth/admin";
 import ProductManager from "@/components/admin/ProductManager";
 
-export const metadata = { title: "Products · NexChair Admin" };
+export const metadata = { title: "Products · NexChaire Admin" };
 
 export default async function AdminProductsPage({
   searchParams,

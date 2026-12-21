@@ -30,7 +30,7 @@ export default function AdminLoginPage() {
       <div className="w-full max-w-md">
         <div className="mb-8">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#c44e18]">
-            NexChair · Admin
+            NexChaire · Admin
           </p>
 
           <h1 className="mt-4 text-4xl font-bold tracking-tight">

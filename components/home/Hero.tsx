@@ -83,7 +83,7 @@ export default function Hero() {
 
               {/* description */}
               <p className="mt-5 text-[15px] leading-[1.75] text-[#FFF9F0]/65 lg:text-[17px]">
-                Every NexChair ships with its full specification sheet -
+                Every NexChaire ships with its full specification sheet -
                 dimensions, mechanism, load rating and warranty - so you choose
                 on facts, not adjectives.
               </p>

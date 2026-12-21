@@ -31,7 +31,7 @@ export default function WhyNexChair() {
       <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr]">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#F26919]">
-            Why NexChair
+            Why NexChaire
           </p>
 
           <h2 className="mt-4 max-w-md text-4xl font-bold leading-tight tracking-tight md:text-5xl">

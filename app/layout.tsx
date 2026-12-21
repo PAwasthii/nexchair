@@ -21,7 +21,7 @@ const cormorantGaramond = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: "NexChair",
+  title: "NexChaire",
   description: "Seating engineered for the long day.",
 };
 
