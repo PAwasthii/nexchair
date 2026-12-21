@@ -10,7 +10,6 @@ const backTypes = ["Mesh", "Fabric", "Leatherette", "Leather"];
 const armrestOptions = [
   "Fixed",
   "Adjustable",
-  "2D Adjustable",
   "4D Adjustable",
   "No armrests",
 ];
@@ -122,9 +121,6 @@ export default function ProductFilters({
     return Array.from(colourSet).sort();
   }, [products]);
 
-  const minVal = parsePrice(minPrice);
-  const maxVal = parsePrice(maxPrice);
-  const budgetError = minVal !== null && maxVal !== null && minVal > maxVal;
 
   /* ── Active filter count ─── */
   const activeFilterCount = [
@@ -358,40 +354,6 @@ export default function ProductFilters({
           {filtersOpen && (
             <div className="mt-3 rounded-[20px] border border-[#E7D4C0] bg-[#FFF9F1] p-5 shadow-[0_4px_16px_rgba(74,48,26,0.07)]">
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-
-                {/* Budget */}
-                <div>
-                  <h4 className="mb-2 text-[12px] font-bold uppercase tracking-[0.2em] text-[#77716B]">
-                    Budget
-                  </h4>
-                  <div className="flex gap-2">
-                    <input
-                      type="number"
-                      min="0"
-                      value={minPrice}
-                      onChange={(e) => setMinPrice(e.target.value)}
-                      placeholder="Min ₹"
-                      className={`w-full rounded-xl border px-3 py-2 text-[13px] text-[#103B39] outline-none focus:border-[#D85B13] ${
-                        budgetError ? "border-red-400" : "border-[#E7D4C0]"
-                      }`}
-                    />
-                    <input
-                      type="number"
-                      min="0"
-                      value={maxPrice}
-                      onChange={(e) => setMaxPrice(e.target.value)}
-                      placeholder="Max ₹"
-                      className={`w-full rounded-xl border px-3 py-2 text-[13px] text-[#103B39] outline-none focus:border-[#D85B13] ${
-                        budgetError ? "border-red-400" : "border-[#E7D4C0]"
-                      }`}
-                    />
-                  </div>
-                  {budgetError && (
-                    <p className="mt-1 text-[12px] text-red-500">
-                      Min must not exceed max
-                    </p>
-                  )}
-                </div>
 
                 <PillFilterGroup
                   title="Back Type"
