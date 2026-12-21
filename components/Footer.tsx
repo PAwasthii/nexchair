@@ -12,10 +12,12 @@ import {
 } from "@/lib/site";
 
 const shop = [
-  { label: "Ergonomic Chair", href: "/product-range?category=ergonomic-chair" },
   { label: "Executive Chair", href: "/product-range?category=executive-chair" },
-  { label: "Lounge Chair",    href: "/product-range?category=lounge-chair" },
+  { label: "Staff Chair",     href: "/product-range?category=staff-chair" },
+  { label: "Ergonomic Chair", href: "/product-range?category=ergonomic-chair" },
   { label: "Visitor Chair",   href: "/product-range?category=visitor-chair" },
+  { label: "Lounge Chair",    href: "/product-range?category=lounge-chair" },
+  { label: "Canteen Chair",   href: "/product-range?category=canteen-chair" },
 ];
 
 const company = [
@@ -116,7 +118,7 @@ export default function Footer() {
               {/* Email */}
               <a
                 href={contactEmailHref}
-                className="flex items-start gap-3 break-all text-[15px] font-semibold text-white transition hover:text-[#F5EBDD]"
+                className="flex items-start gap-3 break-words text-[15px] font-semibold text-white transition hover:text-[#F5EBDD]"
               >
                 <svg
                   className="mt-0.5 h-5 w-5 shrink-0 text-[#F26919]"
